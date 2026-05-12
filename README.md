@@ -1,7 +1,5 @@
 # Cross-Community Topic Analysis on Reddit
 
-**CSE 472 -- Social Media Mining -- Final Project**
-
 ---
 
 ## Table of Contents
